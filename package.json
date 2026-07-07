@@ -1,0 +1,12 @@
+{
+  "name": "expense-app",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n backend,mobile -c blue,magenta \"npm run dev --prefix backend\" \"npm start --prefix mobile\"",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:mobile": "npm start --prefix mobile"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
